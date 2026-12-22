@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet NovaPulse, a smart everyday watch designed to keep your day moving." />
+  <title>NovaPulse — Move with purpose</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#111827',
+            violet: '#7657F6',
+            mint: '#B9F4D8',
+            paper: '#F7F7FB'
+          },
+          fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui'] }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-paper text-ink antialiased">
+  <header class="sticky top-0 z-50 border-b border-slate-200/70 bg-white/90 backdrop-blur">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-2 text-xl font-extrabold tracking-tight">
+        <span class="brand-mark">N</span> NOVAPULSE
+      </a>
+      <button id="menuBtn" class="rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold md:hidden" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <div id="navLinks" class="nav-links hidden items-center gap-8 text-sm font-semibold md:flex">
+        <a class="nav-link" href="#features">Features</a>
+        <a class="nav-link" href="#benefits">Why NovaPulse</a>
+        <a class="nav-link" href="#reviews">Reviews</a>
+        <a href="#buy" class="rounded-full bg-ink px-5 py-3 text-white transition hover:bg-violet">Get yours</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-wrap overflow-hidden">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:py-24 lg:px-8">
+        <div class="relative z-10">
+          <p class="mb-5 inline-flex items-center gap-2 rounded-full border border-violet/20 bg-white px-4 py-2 text-xs font-bold uppercase tracking-[.18em] text-violet">
+            <span class="h-2 w-2 rounded-full bg-violet"></span> Your day, in sync
+          </p>
+          <h1 class="max-w-xl text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">Move with <span class="text-violet">purpose.</span></h1>
+          <p class="mt-6 max-w-lg text-lg leading-8 text-slate-600">Meet NovaPulse — the smart everyday watch that helps you stay connected, keep moving and make more of every moment.</p>
+          <div class="mt-9 flex flex-wrap gap-4">
+            <a href="#buy" class="rounded-full bg-violet px-7 py-4 text-sm font-bold text-white shadow-lg shadow-violet/20 transition hover:-translate-y-1 hover:bg-violet-700">Explore NovaPulse <span aria-hidden="true">→</span></a>
+            <a href="#features" class="rounded-full border border-slate-300 bg-white px-7 py-4 text-sm font-bold transition hover:border-violet hover:text-violet">Discover features</a>
+          </div>
+          <div class="mt-12 flex items-center gap-8 border-t border-slate-200 pt-6">
+            <div><p class="text-2xl font-extrabold">7 days</p><p class="text-xs text-slate-500">Battery goal*</p></div>
+            <div><p class="text-2xl font-extrabold">24/7</p><p class="text-xs text-slate-500">Everyday tracking</p></div>
+            <div><p class="text-2xl font-extrabold">1.9”</p><p class="text-xs text-slate-500">Bright display</p></div>
+          </div>
+          <p class="mt-3 text-[11px] text-slate-400">*Illustrative product concept. Specifications are for this student project demo.</p>
+        </div>
+        <div class="watch-stage relative mx-auto flex w-full max-w-xl items-center justify-center">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div class="watch-shadow"></div>
+          <div class="watch">
+            <div class="strap strap-top"></div>
+            <div class="watch-case">
+              <div class="watch-screen">
+                <div class="screen-top"><span>9:41</span><span>◔ ▰</span></div>
+                <div class="screen-date">MONDAY, 23 JUNE</div>
+                <div class="screen-time">09<span>:</span>41</div>
+                <div class="screen-bottom">
+                  <div><span class="screen-icon">♡</span><b>82</b><small>BPM</small></div>
+                  <div><span class="screen-icon">↗</span><b>6,240</b><small>STEPS</small></div>
+                </div>
+                <div class="screen-pill">LET'S MOVE</div>
+              </div>
+            </div>
+            <div class="strap strap-bottom"></div>
+          </div>
+          <div class="floating-note note-top"><span class="note-dot"></span> Stay in your flow</div>
+          <div class="floating-note note-bottom">✦ Designed for every day</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+      <div class="mx-auto mb-12 max-w-2xl text-center">
+        <p class="section-kicker">Made to keep up</p>
+        <h2 class="section-title">Small details. <span class="text-violet">Big difference.</span></h2>
+        <p class="mt-4 leading-7 text-slate-600">Everything you need to make your everyday routine feel a little more effortless.</p>
+      </div>
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="feature-card"><div class="feature-icon">◷</div><h3>All-day battery</h3><p>Spend less time charging and more time doing what matters.</p></article>
+        <article class="feature-card"><div class="feature-icon">♡</div><h3>Wellness insights</h3><p>Keep an eye on activity, heart-rate trends and daily movement.</p></article>
+        <article class="feature-card"><div class="feature-icon">⌁</div><h3>Stay connected</h3><p>See useful notifications and keep your day within reach.</p></article>
+        <article class="feature-card"><div class="feature-icon">☼</div><h3>Bright display</h3><p>View your essentials clearly with a vivid, easy-to-read screen.</p></article>
+      </div>
+    </section>
+
+    <section id="benefits" class="bg-ink text-white">
+      <div class="mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-2 lg:px-8">
+        <div class="benefit-art">
+          <div class="benefit-circle"></div>
+          <div class="benefit-copy"><span>YOUR PACE</span><strong>YOUR<br>DAY.</strong><small>Make room for more.</small></div>
+          <div class="benefit-chip chip-a">✦ Focus</div><div class="benefit-chip chip-b">↗ Progress</div>
+        </div>
+        <div>
+          <p class="section-kicker text-mint">More than a watch</p>
+          <h2 class="section-title text-white">A little support for your <span class="text-mint">big days.</span></h2>
+          <p class="mt-5 leading-8 text-slate-300">NovaPulse brings everyday essentials together in one simple place. Build a routine, notice your progress and stay on top of the moments that matter — without making life more complicated.</p>
+          <ul class="mt-8 space-y-4 text-sm text-slate-200">
+            <li class="flex gap-3"><span class="check">✓</span> Make daily movement part of your routine</li>
+            <li class="flex gap-3"><span class="check">✓</span> Keep useful updates close at hand</li>
+            <li class="flex gap-3"><span class="check">✓</span> Choose a clean look that fits your style</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="mx-auto max-w-7xl px-5 py-20 lg:px-8">
+      <div class="mb-10 text-center"><p class="section-kicker">Kind words</p><h2 class="section-title">Made for real-life <span class="text-violet">moments.</span></h2><p class="mt-3 text-sm text-slate-500">Sample testimonials for the project demo — replace with genuine reviews if available.</p></div>
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="review-card"><div class="stars">★★★★★</div><p>“I like having my everyday updates in one place. The simple design makes it easy to use.”</p><div class="review-person"><span class="avatar">A</span><div><b>Alex R.</b><small>Demo customer</small></div></div></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“It fits into my routine without feeling complicated. The display is my favourite part.”</p><div class="review-person"><span class="avatar">M</span><div><b>Maya K.</b><small>Demo customer</small></div></div></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>“A clean, comfortable everyday concept with the features I would want close by.”</p><div class="review-person"><span class="avatar">J</span><div><b>Jordan T.</b><small>Demo customer</small></div></div></article>
+      </div>
+    </section>
+
+    <section id="buy" class="px-5 pb-20 lg:px-8">
+      <div class="cta-panel mx-auto max-w-7xl overflow-hidden rounded-[2rem] px-7 py-14 text-center text-white sm:px-12">
+        <p class="section-kicker text-mint">Your next step starts here</p>
+        <h2 class="mx-auto mt-3 max-w-2xl text-4xl font-extrabold tracking-tight sm:text-5xl">Make every day count.</h2>
+        <p class="mx-auto mt-5 max-w-xl leading-7 text-slate-300">Bring your routine, reminders and daily movement together with NovaPulse.</p>
+        <a href="mailto:hello@novapulse.example?subject=NovaPulse%20product%20enquiry" class="mt-8 inline-flex rounded-full bg-mint px-8 py-4 text-sm font-extrabold text-ink transition hover:-translate-y-1 hover:bg-white">Get started <span class="ml-2">→</span></a>
+        <p class="mt-4 text-xs text-slate-400">Student project concept · Not an actual store</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 bg-white">
+    <div class="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-8 text-sm text-slate-500 md:flex-row md:items-center md:justify-between lg:px-8">
+      <a href="#home" class="flex items-center gap-2 font-extrabold tracking-tight text-ink"><span class="brand-mark">N</span> NOVAPULSE</a>
+      <div class="flex flex-wrap gap-5"><a href="#features" class="hover:text-violet">Features</a><a href="#benefits" class="hover:text-violet">Benefits</a><a href="#reviews" class="hover:text-violet">Reviews</a><a href="mailto:hello@novapulse.example" class="hover:text-violet">Contact</a></div>
+      <p>© 2026 NovaPulse. Student project demo.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

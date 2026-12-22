@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif; }
+section[id] { scroll-margin-top: 82px; }
+.brand-mark { display:inline-grid; place-items:center; width:30px; height:30px; border-radius:10px; background:#7657F6; color:white; font-size:17px; font-weight:800; }
+.nav-link { transition: color .2s ease; }
+.nav-link:hover { color:#7657F6; }
+.hero-wrap { background: radial-gradient(circle at 80% 35%, rgba(185,244,216,.6), transparent 25%), linear-gradient(135deg,#f7f7fb 0%,#f2f0ff 100%); }
+.watch-stage { min-height:480px; isolation:isolate; }
+.orb { position:absolute; border-radius:50%; z-index:-1; }
+.orb-one { width:390px; height:390px; background:linear-gradient(135deg,#d9d0ff,#b9f4d8); opacity:.8; }
+.orb-two { width:460px; height:460px; border:1px solid rgba(118,87,246,.25); }
+.watch-shadow { position:absolute; width:220px; height:35px; bottom:40px; border-radius:50%; background:rgba(28,24,55,.18); filter:blur(18px); }
+.watch { position:relative; display:flex; flex-direction:column; align-items:center; transform:rotate(-12deg); filter:drop-shadow(20px 28px 20px rgba(45,35,90,.18)); }
+.strap { width:115px; height:145px; background:linear-gradient(90deg,#28243b,#514a70,#252238); }
+.strap-top { border-radius:42px 42px 12px 12px; margin-bottom:-12px; }
+.strap-bottom { border-radius:12px 12px 42px 42px; margin-top:-12px; }
+.watch-case { width:205px; height:245px; border:9px solid #252238; border-radius:48px; padding:8px; background:linear-gradient(145deg,#aaa4c3,#302b45); box-shadow:inset 2px 2px 4px #fff8; }
+.watch-screen { height:100%; border-radius:33px; padding:16px 13px; color:#fff; background:radial-gradient(circle at 70% 10%,#5e4aa8,#171629 65%); text-align:center; }
+.screen-top { display:flex; justify-content:space-between; font-size:9px; font-weight:700; }
+.screen-date { margin-top:17px; color:#c8c2e8; font-size:7px; letter-spacing:1.5px; }
+.screen-time { margin-top:3px; font-size:43px; line-height:1.1; font-weight:700; letter-spacing:-3px; }
+.screen-time span { color:#b9f4d8; }
+.screen-bottom { display:flex; justify-content:space-around; margin-top:17px; }
+.screen-bottom div { display:grid; justify-items:center; gap:1px; }
+.screen-icon { color:#b9f4d8; font-size:15px; }
+.screen-bottom b { font-size:12px; }
+.screen-bottom small { color:#aaa5c6; font-size:6px; letter-spacing:1px; }
+.screen-pill { display:inline-block; margin-top:15px; border:1px solid #8c80c7; border-radius:20px; padding:4px 12px; color:#b9f4d8; font-size:6px; letter-spacing:1.4px; }
+.floating-note { position:absolute; border:1px solid #ffffffb8; border-radius:15px; background:#fff; padding:12px 16px; box-shadow:0 12px 35px #38305b18; color:#34304b; font-size:12px; font-weight:700; }
+.note-top { top:75px; right:0; }.note-bottom { bottom:65px; left:0; }
+.note-dot { display:inline-block; width:7px; height:7px; margin-right:7px; border-radius:50%; background:#7657F6; }
+.section-kicker { color:#7657F6; font-size:11px; font-weight:800; letter-spacing:2.5px; text-transform:uppercase; }
+.section-title { margin-top:10px; font-size:clamp(2rem,4vw,3.25rem); font-weight:800; line-height:1.12; letter-spacing:-.04em; }
+.feature-card { border:1px solid #e8e7f0; border-radius:22px; background:white; padding:27px 23px; transition:transform .25s ease,box-shadow .25s ease; }
+.feature-card:hover { transform:translateY(-6px); box-shadow:0 18px 40px #28204410; }
+.feature-icon { display:grid; place-items:center; width:47px; height:47px; border-radius:15px; background:#f0edff; color:#7657F6; font-size:25px; }
+.feature-card h3 { margin-top:22px; font-size:17px; font-weight:800; }
+.feature-card p { margin-top:9px; color:#64748b; font-size:13px; line-height:1.8; }
+.benefit-art { position:relative; display:grid; min-height:390px; place-items:center; overflow:hidden; border:1px solid #ffffff20; border-radius:28px; background:linear-gradient(145deg,#27213e,#171525); }
+.benefit-circle { position:absolute; width:300px; height:300px; border:1px solid #b9f4d855; border-radius:50%; box-shadow:0 0 0 35px #b9f4d80b,0 0 0 70px #b9f4d807; }
+.benefit-copy { position:relative; z-index:1; text-align:center; }
+.benefit-copy span { color:#b9f4d8; font-size:10px; font-weight:700; letter-spacing:4px; }
+.benefit-copy strong { display:block; margin:8px 0; font-size:65px; font-weight:800; line-height:.9; letter-spacing:-5px; }
+.benefit-copy small { color:#bdb8d1; font-size:12px; }
+.benefit-chip { position:absolute; border:1px solid #ffffff2b; border-radius:30px; background:#ffffff12; padding:10px 16px; color:#d9d5e8; font-size:12px; backdrop-filter:blur(8px); }
+.chip-a { top:45px; left:30px; }.chip-b { right:28px; bottom:42px; }
+.check { display:grid; width:21px; height:21px; flex:none; place-items:center; border-radius:50%; background:#b9f4d8; color:#111827; font-weight:900; }
+.review-card { border:1px solid #e8e7f0; border-radius:22px; background:white; padding:26px; }
+.stars { color:#7657F6; letter-spacing:3px; }
+.review-card p { min-height:100px; margin-top:17px; color:#475569; font-size:14px; line-height:1.9; }
+.review-person { display:flex; align-items:center; gap:11px; border-top:1px solid #eeeef3; padding-top:18px; }
+.avatar { display:grid; width:37px; height:37px; place-items:center; border-radius:50%; background:#eeeaff; color:#7657F6; font-weight:800; }
+.review-person b,.review-person small { display:block; }.review-person b { font-size:12px; }.review-person small { margin-top:2px; color:#94a3b8; font-size:10px; }
+.cta-panel { background:radial-gradient(circle at 85% 20%,#4b3d83,transparent 28%),linear-gradient(120deg,#171525,#30244f); }
+@media (max-width:767px) {
+  .nav-links.open { position:absolute; top:66px; left:0; right:0; display:flex; flex-direction:column; align-items:stretch; gap:0; border-bottom:1px solid #e5e7eb; background:white; padding:10px 22px 20px; box-shadow:0 15px 25px #11182712; }
+  .nav-links.open a { padding:13px 0; }
+  .nav-links.open a:last-child { margin-top:8px; padding:13px 20px; text-align:center; }
+  .watch-stage { min-height:410px; }.orb-one { width:300px;height:300px; }.orb-two { width:350px;height:350px; }
+  .note-top { right:-2px; top:42px; }.note-bottom { left:-2px; bottom:35px; }
+}
+@media (prefers-reduced-motion: reduce) { html {scroll-behavior:auto;} *,*::before,*::after {transition:none!important;} }
